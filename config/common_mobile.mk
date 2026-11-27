@@ -10,8 +10,8 @@ include vendor/lineage/config/lineage_audio.mk
 
 # Default notification/alarm sounds
 PRODUCT_PRODUCT_PROPERTIES += \
-    ro.config.notification_sound=Argon.ogg \
-    ro.config.alarm_alert=Hassium.ogg
+    ro.config.notification_sound=WP81_Alert01.ogg \
+    ro.config.alarm_alert=WP81_Alarm01.ogg
 
 # Apps
 PRODUCT_PACKAGES += \

@@ -18,7 +18,7 @@ PRODUCT_PACKAGES += \
 
 # Default ringtone
 PRODUCT_PRODUCT_PROPERTIES += \
-    ro.config.ringtone=Orion.ogg
+    ro.config.ringtone=WP81_Ring01.ogg
 
 # Tethering - allow without requiring a provisioning app
 # (for devices that check this)
